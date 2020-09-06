@@ -2,17 +2,15 @@
 
 
 **创建小部件View**
- - 扫码条View(播放扫码条动画)
- - 扫码区域View(确定解析区域)
- - 手电筒View(可提示打开关闭手电筒)
- - 定位点View(扫码成功后的位置提示)
-
+ - 扫码条View(播放扫码条动画)   //默认 ScanBarView
+ - 扫码区域View(确定解析区域)  
+ - 手电筒View(可提示打开关闭手电筒)  //默认 ScanLightView 
+ - 定位点View(扫码成功后的位置提示)  //默认 LocationView
+  
 **编写XML布局，将小部件View配好位置信息**
 
 **创建容器View**
 扫码的本身，继承FreeZxingView，传入上步XML
-
-
 
 ----
 
@@ -230,13 +228,14 @@ class LocationView @JvmOverloads constructor(context: Context, attributeSet: Att
 ```
 只需实现ScanLocViewCallBack接口提供的toLocation方法
 qrPoint 为二维码中心坐标，run是之后的回调事件，  如果你不想展示定位点， 那么设置为隐藏后回调里边可以直接调用run()
-
+ 
 ### 配置布局
 以默认为例
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/base_floor"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -248,7 +247,7 @@ qrPoint 为二维码中心坐标，run是之后的回调事件，  如果你不�
         android:layout_height="45dp"
         android:alpha="0.7"
         android:visibility="gone" />
-        
+
     <com.ailiwean.core.view.ScanBarView
         android:id="@+id/scanBarView"
         android:layout_width="match_parent"
@@ -264,13 +263,20 @@ qrPoint 为二维码中心坐标，run是之后的回调事件，  如果你不�
 
     <View
         android:id="@+id/scanRectView"
-        android:layout_width="300dp"
-        android:layout_height="300dp"
-        android:layout_gravity="center"
-        android:background="#1f000000" />
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center" />
+
+
+    <com.ailiwean.core.view.MaskView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:camera_clearById="@id/scanRectView"
+        app:camera_maskBgColor="#5f000000" />
 
 </FrameLayout>
 ```
+提供了默认遮罩层MaskView
 
 ### 创建容器View
 
