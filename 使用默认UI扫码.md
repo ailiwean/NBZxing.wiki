@@ -63,25 +63,4 @@ class CusZxingView @JvmOverloads constructor(context: Context, attributeSet: Att
         cusZxingView.synchLifeStart(this);
     }
 ```
-
 **注意：仅支持AndroidX**
-
-
-#### 图片资源解析
-在NBZxingView的子类中调用
-
-```
-  	parseFile(filePath: String);
-
-	//当图片过大需要手动压缩时，处理完请传入Bitmap
-	parseBitmap(bitmap: Bitmap)
-
-```
-重写该方法处理回调
-```
-
-protected open fun resultBackFile(content: String) {
-	//扫描失败content返回空字符串，可自行提示
-}
-
-```
