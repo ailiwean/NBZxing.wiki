@@ -14,7 +14,7 @@ class CusZxingView @JvmOverloads constructor(context: Context, attributeSet: Att
 
 
     /***
-     * 返回扫码类型
+     * 设定扫码类型
      * 1 ScanTypeConfig.HIGH_FREQUENCY 高频率格式(默认)
      * 2 ScanTypeConfig.ALL  所有格式
      * 3 ScanTypeConfig.ONLY_QR_CODE 仅QR_CODE格式
