@@ -63,4 +63,3 @@ class CusZxingView @JvmOverloads constructor(context: Context, attributeSet: Att
         cusZxingView.synchLifeStart(this);
     }
 ```
-**注意：仅支持AndroidX**
