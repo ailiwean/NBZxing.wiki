@@ -313,4 +313,4 @@ open class NBZxingView @JvmOverloads constructor(context: Context, attributeSet:
 provideFloorView()方法中传入我们配好的布局即可。剩下的流程与默认的UI用法完全相同
 
 
-[默认UI扫码](https://github.com/ailiwean/NBZxing/wiki/%E9%BB%98%E8%AE%A4UI%E6%89%AB%E7%A0%81)
+[默认UI扫码](https://github.com/ailiwean/NBZxing/wiki/****%E9%BB%98%E8%AE%A4UI%E6%89%AB%E7%A0%81****)
