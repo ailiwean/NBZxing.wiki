@@ -276,7 +276,7 @@ qrPoint 为二维码中心坐标，run是之后的回调事件，  如果你不�
 
 </FrameLayout>
 ```
-提供了默认遮罩层MaskView
+提供了默认遮罩层MaskView， 解析区域可以多层嵌套，参考点是屏幕所以并不影响
 
 ### 创建容器View
 
