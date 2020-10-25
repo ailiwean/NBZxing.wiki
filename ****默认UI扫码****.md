@@ -10,8 +10,8 @@ class CusZxingView @JvmOverloads constructor(context: Context, attributeSet: Att
     /***
      * 扫码结果回调
      */
-    override fun resultBack(content: String) {
-        Toast.makeText(context, content, Toast.LENGTH_SHORT).show()
+    override fun resultBack(result: Result) {
+        Toast.makeText(context, result.text, Toast.LENGTH_SHORT).show()
     }
 
 
