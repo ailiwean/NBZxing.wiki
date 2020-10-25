@@ -2,6 +2,8 @@
 
  **step1.  自定义一个View继承NBZxingView**
 
+提供了两种默认风格，分别位于style1,style2包下， 具体效果可去demo体验
+
 ```
 class CusZxingView @JvmOverloads constructor(context: Context, attributeSet: AttributeSet? = null, def: Int = 0) : NBZxingView(context, attributeSet, def) {
 
